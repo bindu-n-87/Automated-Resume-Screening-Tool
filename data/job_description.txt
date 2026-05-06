@@ -1,0 +1,25 @@
+Job Title: Data Analyst
+
+We are looking for a Data Analyst with strong analytical and problem-solving skills. The candidate should be proficient in data analysis and visualization techniques.
+
+Required Skills:
+- Python
+- SQL
+- Microsoft Excel
+- Data Analysis
+- Data Visualization
+- Statistics
+- Machine Learning (basic knowledge)
+
+Responsibilities:
+- Analyze large datasets to extract meaningful insights
+- Clean and preprocess data using Python
+- Create dashboards and reports using tools like Power BI or Tableau
+- Perform statistical analysis and data modeling
+- Work with cross-functional teams to understand business requirements
+
+Preferred Qualifications:
+- Experience with Pandas, NumPy
+- Knowledge of Scikit-learn
+- Basic understanding of data pipelines
+- Good communication skills
